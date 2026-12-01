@@ -1,0 +1,13 @@
+{
+  "steps": 196,
+  "phase": "done",
+  "abort_reason": null,
+  "n_views": 12,
+  "captures": 12,
+  "estimate_error_m": 0.01545236260913092,
+  "overlap": 0.6120001449201953,
+  "azimuth_coverage": 1.0,
+  "home_error_m": 0.16917981282015976,
+  "final_z": 0.0,
+  "complete": true
+}
